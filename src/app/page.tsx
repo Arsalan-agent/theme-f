@@ -54,7 +54,7 @@ const Page = () => {
         >
           <img 
             className="w-32 h-32 rounded-full mx-auto border-4 border-sky-500/50 object-cover shadow-[0_0_30px_rgba(56,189,248,0.4)] transition-transform duration-500 group-hover:scale-110" 
-            src="/azz.JPG" 
+            src="/azz.jpg" 
             alt="Profile" 
           />
         </motion.div>
